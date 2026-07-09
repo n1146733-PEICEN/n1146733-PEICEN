@@ -1,6 +1,9 @@
 ## 嗨 大家好👋
 我是目前就讀國立台北商業大學 資訊管理系 夜間部 二技一年級的學生**謝沛岑**
 目前正在為前往資安的路上默默學習
+![](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 <!--
 **n1146733-PEICEN/n1146733-PEICEN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
