@@ -1,4 +1,5 @@
-## Hi there 👋
+## 嗨 大家好👋
+我是目前就讀國立台北商業大學 資訊管理系 夜間部 二技一年級的學生**謝沛岑**
 
 <!--
 **n1146733-PEICEN/n1146733-PEICEN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
